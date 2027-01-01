@@ -1,0 +1,121 @@
+ticket_id,text,queue
+TKT-00344,network connectivity my workstation keeps disconnecting from the office network this is affecting our daily operations,IT Support
+TKT-00418,invoice request please send me a copy of my latest invoice the problem has continued since yesterday,Billing and Payments
+TKT-00169,feature availability is this functionality available in the current product version the issue is affecting multiple users,Product Support
+TKT-00547,return pickup please arrange a pickup for my returned product i need assistance resolving this issue,Returns and Exchanges
+TKT-00134,product compatibility i need to know whether this product supports our environment please let me know the next steps,Product Support
+TKT-00541,return pickup please arrange a pickup for my returned product the problem has continued since yesterday,Returns and Exchanges
+TKT-00387,account permissions i cannot access a shared internal company folder i need assistance resolving this issue,IT Support
+TKT-00053,database error the application reports a database connection error please let me know the next steps,Technical Support
+TKT-00579,missing accessory my delivered product is missing an accessory this issue started today,Returns and Exchanges
+TKT-00583,exchange eligibility please confirm whether my purchase is eligible for exchange please let me know the next steps,Returns and Exchanges
+TKT-00457,payment confirmation i have made a payment but have not received confirmation the issue is affecting multiple users,Billing and Payments
+TKT-00277,service clarification i need clarification about the service provided i have already tried restarting the system,Customer Service
+TKT-00370,software access request i need access to an internal company software application this is affecting our daily operations,IT Support
+TKT-00438,refund status i would like to know the status of my payment refund please let me know the next steps,Billing and Payments
+TKT-00452,payment confirmation i have made a payment but have not received confirmation i need assistance resolving this issue,Billing and Payments
+TKT-00406,payment failure my payment transaction failed but the amount was deducted i need assistance resolving this issue,Billing and Payments
+TKT-00518,exchange request i want to exchange my product for another model please investigate this as soon as possible,Returns and Exchanges
+TKT-00144,product usage guidance please provide instructions for using the product i need assistance resolving this issue,Product Support
+TKT-00287,customer query i have a question about my customer account this issue started today,Customer Service
+TKT-00530,damaged product the product arrived damaged and i need a replacement please investigate this as soon as possible,Returns and Exchanges
+TKT-00473,duplicate payment i seem to have been charged twice for the same transaction the problem has continued since yesterday,Billing and Payments
+TKT-00316,email configuration my corporate email is not synchronizing correctly this is affecting our daily operations,IT Support
+TKT-00010,application crashes the application crashes whenever i try to open the dashboard this issue started today,Technical Support
+TKT-00589,exchange eligibility please confirm whether my purchase is eligible for exchange i need assistance resolving this issue,Returns and Exchanges
+TKT-00155,product update question i need information about the latest product update please investigate this as soon as possible,Product Support
+TKT-00090,unexpected application error an unexpected error appears while using the application please investigate this as soon as possible,Technical Support
+TKT-00009,application crashes the application crashes whenever i try to open the dashboard the problem has continued since yesterday,Technical Support
+TKT-00245,customer feedback i want to share feedback about my recent experience i need assistance resolving this issue,Customer Service
+TKT-00326,vpn connection i cannot connect to the organization s vpn the problem has continued since yesterday,IT Support
+TKT-00138,product compatibility i need to know whether this product supports our environment please let me know the next steps,Product Support
+TKT-00502,return request i would like to return an item that i recently purchased i need assistance resolving this issue,Returns and Exchanges
+TKT-00263,contact request please arrange for a customer representative to contact me this is affecting our daily operations,Customer Service
+TKT-00577,missing accessory my delivered product is missing an accessory the problem has continued since yesterday,Returns and Exchanges
+TKT-00226,account information please help me update or understand my account information this issue started today,Customer Service
+TKT-00587,exchange eligibility please confirm whether my purchase is eligible for exchange this is affecting our daily operations,Returns and Exchanges
+TKT-00265,contact request please arrange for a customer representative to contact me please investigate this as soon as possible,Customer Service
+TKT-00570,return status i want to check the status of my return request this is affecting our daily operations,Returns and Exchanges
+TKT-00011,api connection failure our api requests are failing with connection timeout errors this issue started today,Technical Support
+TKT-00105,product feature question i need help understanding how to use the product features i have already tried restarting the system,Product Support
+TKT-00342,network connectivity my workstation keeps disconnecting from the office network please investigate this as soon as possible,IT Support
+TKT-00282,customer query i have a question about my customer account this is affecting our daily operations,Customer Service
+TKT-00497,payment method i need help changing the payment method the problem has continued since yesterday,Billing and Payments
+TKT-00396,device configuration i need help configuring my company issued device please let me know the next steps,IT Support
+TKT-00274,service clarification i need clarification about the service provided the issue is affecting multiple users,Customer Service
+TKT-00100,system functionality issue a core application feature is not working as expected the problem has continued since yesterday,Technical Support
+TKT-00408,payment failure my payment transaction failed but the amount was deducted please investigate this as soon as possible,Billing and Payments
+TKT-00447,subscription billing my subscription renewal amount appears incorrect i need assistance resolving this issue,Billing and Payments
+TKT-00474,duplicate payment i seem to have been charged twice for the same transaction please let me know the next steps,Billing and Payments
+TKT-00061,performance issue the application is responding very slowly during normal usage the issue is affecting multiple users,Technical Support
+TKT-00125,feature not working the product feature is not behaving as described this issue started today,Product Support
+TKT-00327,vpn connection i cannot connect to the organization s vpn please investigate this as soon as possible,IT Support
+TKT-00238,service request i would like to speak with someone about my service request the problem has continued since yesterday,Customer Service
+TKT-00353,password reset i need assistance resetting my employee account password i need assistance resolving this issue,IT Support
+TKT-00289,customer query i have a question about my customer account the problem has continued since yesterday,Customer Service
+TKT-00116,configuration help please help me configure the product for our organization i have already tried restarting the system,Product Support
+TKT-00031,server unavailable the application server is unavailable and users cannot connect the problem has continued since yesterday,Technical Support
+TKT-00554,replacement request i need a replacement for the defective item this is affecting our daily operations,Returns and Exchanges
+TKT-00543,return pickup please arrange a pickup for my returned product please investigate this as soon as possible,Returns and Exchanges
+TKT-00318,email configuration my corporate email is not synchronizing correctly the issue is affecting multiple users,IT Support
+TKT-00454,payment confirmation i have made a payment but have not received confirmation this is affecting our daily operations,Billing and Payments
+TKT-00106,product feature question i need help understanding how to use the product features i need assistance resolving this issue,Product Support
+TKT-00349,network connectivity my workstation keeps disconnecting from the office network the problem has continued since yesterday,IT Support
+TKT-00566,return status i want to check the status of my return request please let me know the next steps,Returns and Exchanges
+TKT-00030,login error i receive an unexpected error when logging into the application i have already tried restarting the system,Technical Support
+TKT-00147,product usage guidance please provide instructions for using the product please let me know the next steps,Product Support
+TKT-00442,subscription billing my subscription renewal amount appears incorrect i need assistance resolving this issue,Billing and Payments
+TKT-00503,return request i would like to return an item that i recently purchased the problem has continued since yesterday,Returns and Exchanges
+TKT-00311,email configuration my corporate email is not synchronizing correctly this issue started today,IT Support
+TKT-00163,feature availability is this functionality available in the current product version this is affecting our daily operations,Product Support
+TKT-00154,product update question i need information about the latest product update this issue started today,Product Support
+TKT-00110,product feature question i need help understanding how to use the product features the problem has continued since yesterday,Product Support
+TKT-00374,hardware problem my workstation hardware is not functioning correctly this is affecting our daily operations,IT Support
+TKT-00347,network connectivity my workstation keeps disconnecting from the office network i need assistance resolving this issue,IT Support
+TKT-00040,server unavailable the application server is unavailable and users cannot connect i have already tried restarting the system,Technical Support
+TKT-00258,account assistance i need help understanding the services available to me i have already tried restarting the system,Customer Service
+TKT-00556,replacement request i need a replacement for the defective item the problem has continued since yesterday,Returns and Exchanges
+TKT-00475,duplicate payment i seem to have been charged twice for the same transaction this issue started today,Billing and Payments
+TKT-00003,application crashes the application crashes whenever i try to open the dashboard i need assistance resolving this issue,Technical Support
+TKT-00089,unexpected application error an unexpected error appears while using the application this is affecting our daily operations,Technical Support
+TKT-00310,laptop access issue i cannot access my company laptop using my credentials this is affecting our daily operations,IT Support
+TKT-00210,general enquiry i would like assistance with a general account enquiry the problem has continued since yesterday,Customer Service
+TKT-00122,feature not working the product feature is not behaving as described this issue started today,Product Support
+TKT-00262,contact request please arrange for a customer representative to contact me the issue is affecting multiple users,Customer Service
+TKT-00334,printer problem the office printer is not responding to print requests please investigate this as soon as possible,IT Support
+TKT-00443,subscription billing my subscription renewal amount appears incorrect please investigate this as soon as possible,Billing and Payments
+TKT-00257,account assistance i need help understanding the services available to me please let me know the next steps,Customer Service
+TKT-00060,database error the application reports a database connection error i have already tried restarting the system,Technical Support
+TKT-00278,service clarification i need clarification about the service provided the issue is affecting multiple users,Customer Service
+TKT-00431,refund status i would like to know the status of my payment refund i have already tried restarting the system,Billing and Payments
+TKT-00197,product limitation the product does not support the workflow we expected please investigate this as soon as possible,Product Support
+TKT-00139,product compatibility i need to know whether this product supports our environment the issue is affecting multiple users,Product Support
+TKT-00062,performance issue the application is responding very slowly during normal usage please investigate this as soon as possible,Technical Support
+TKT-00339,printer problem the office printer is not responding to print requests please investigate this as soon as possible,IT Support
+TKT-00568,return status i want to check the status of my return request the problem has continued since yesterday,Returns and Exchanges
+TKT-00574,missing accessory my delivered product is missing an accessory please let me know the next steps,Returns and Exchanges
+TKT-00132,product compatibility i need to know whether this product supports our environment i have already tried restarting the system,Product Support
+TKT-00440,refund status i would like to know the status of my payment refund please let me know the next steps,Billing and Payments
+TKT-00059,database error the application reports a database connection error i need assistance resolving this issue,Technical Support
+TKT-00429,incorrect charge i noticed an unexpected charge on my account this issue started today,Billing and Payments
+TKT-00382,account permissions i cannot access a shared internal company folder the issue is affecting multiple users,IT Support
+TKT-00582,exchange eligibility please confirm whether my purchase is eligible for exchange the issue is affecting multiple users,Returns and Exchanges
+TKT-00301,laptop access issue i cannot access my company laptop using my credentials i have already tried restarting the system,IT Support
+TKT-00267,contact request please arrange for a customer representative to contact me i need assistance resolving this issue,Customer Service
+TKT-00191,product limitation the product does not support the workflow we expected please let me know the next steps,Product Support
+TKT-00477,duplicate payment i seem to have been charged twice for the same transaction i need assistance resolving this issue,Billing and Payments
+TKT-00288,customer query i have a question about my customer account i have already tried restarting the system,Customer Service
+TKT-00057,database error the application reports a database connection error this is affecting our daily operations,Technical Support
+TKT-00174,product setup i need assistance setting up the product for the first time please investigate this as soon as possible,Product Support
+TKT-00490,tax invoice please provide a tax invoice for my recent purchase the issue is affecting multiple users,Billing and Payments
+TKT-00486,tax invoice please provide a tax invoice for my recent purchase this issue started today,Billing and Payments
+TKT-00146,product usage guidance please provide instructions for using the product this is affecting our daily operations,Product Support
+TKT-00069,performance issue the application is responding very slowly during normal usage this issue started today,Technical Support
+TKT-00386,account permissions i cannot access a shared internal company folder the issue is affecting multiple users,IT Support
+TKT-00229,account information please help me update or understand my account information this issue started today,Customer Service
+TKT-00041,software installation issue the software installation stops before completion i need assistance resolving this issue,Technical Support
+TKT-00286,customer query i have a question about my customer account i need assistance resolving this issue,Customer Service
+TKT-00039,server unavailable the application server is unavailable and users cannot connect the problem has continued since yesterday,Technical Support
+TKT-00081,unexpected application error an unexpected error appears while using the application please let me know the next steps,Technical Support
+TKT-00592,refund after return my returned product was received but the refund is pending i have already tried restarting the system,Returns and Exchanges
+TKT-00237,service request i would like to speak with someone about my service request please investigate this as soon as possible,Customer Service
